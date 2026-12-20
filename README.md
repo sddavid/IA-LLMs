@@ -10,7 +10,7 @@ Repositorio de informes generados automáticamente cada semana sobre IA generati
 
 | Mes | Semanas cubiertas |
 |-----|-------------------|
-| [Diciembre 2026](reportes/2026-12.md) | Semana del 7–13 dic |
+| [Diciembre 2026](reportes/2026-12.md) | Semanas del 7–13 y 14–20 dic |
 
 ## Notas de método
 
